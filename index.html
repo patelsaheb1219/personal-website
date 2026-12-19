@@ -3,591 +3,358 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="author" content="Kishan Patel" />
-  <meta name="description" content="Full-stack Senior Software Engineer at LexisNexis Canada with 6+ years of experience. Builds component platforms, micro frontends, MCP servers and AI agent workflows that help engineering teams ship faster." />
-  <meta name="keywords"
-    content="software, engineer, showcase, patelsaheb, kishan patel, patel kishan, projects, kishan, patel, about, skills, experience, education, contact, webdeveloper, programmer, front-end Developer, front-end development, full-stack developer, react, typescript, mcp server, ai" />
-  <meta name="og:title" content="Kishan Patel - Senior Software Engineer" />
-  <title>Kishan Patel</title>
-  <link rel="stylesheet" href="assets/css/color.css">
-  <link href="https://fonts.googleapis.com/css?family=Roboto|Roboto+Mono|Inconsolata" rel="stylesheet">
-  <link href="https://cdn.materialdesignicons.com/2.0.46/css/materialdesignicons.min.css" rel="stylesheet">
-  <link rel='shortcut icon' type='image/x-icon' href='assets/img/favicon.ico' />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kishan Patel, Senior Software Engineer</title>
+  <meta name="author" content="Kishan Patel">
+  <meta name="description" content="Full-stack Senior Software Engineer at LexisNexis Canada with 6+ years of experience. Builds component platforms, micro frontends, MCP servers and AI agent workflows that help engineering teams ship faster.">
+  <link rel="canonical" href="https://patelsaheb.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://patelsaheb.com/">
+  <meta property="og:title" content="Kishan Patel, Senior Software Engineer">
+  <meta property="og:description" content="Full-stack Senior Software Engineer at LexisNexis Canada with 6+ years of experience. Builds component platforms, micro frontends, MCP servers and AI agent workflows that help engineering teams ship faster.">
+  <meta property="og:image" content="https://patelsaheb.com/assets/img/profile_photo.jpg">
+  <link rel="icon" href="assets/img/favicon.ico">
+  <script>
+    (function (root) {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) { /* storage unavailable */ }
+      root.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      root.classList.add('js');
+    })(document.documentElement);
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  <script
-    type="text/javascript"> (function (d, w, c) { (w[c] = w[c] || []).push(function () { try { w.yaCounter41478434 = new Ya.Metrika({ id: 41478434, clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true, trackHash: true }); } catch (e) { } }); var n = d.getElementsByTagName("script")[0], s = d.createElement("script"), f = function () { n.parentNode.insertBefore(s, n); }; s.type = "text/javascript"; s.async = true; s.src = "https://mc.yandex.ru/metrika/watch.js"; if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); } })(document, window, "yandex_metrika_callbacks");</script>
-  <noscript>
-    <div><img src="https://mc.yandex.ru/watch/41478434" style="position:absolute; left:-9999px;" alt="" /></div>
-  </noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Public+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 
 <body>
-  <!--Main menu-->
-  <div class="menu">
-    <div class="container">
-      <div class="row">
-        <div class="menu__wrapper d-none d-lg-block col-md-12">
-          <nav>
-            <ul class="d-flex justify-content-center gap-4">
-              <li><a href="#hello">Hello</a></li>
-              <li><a href="#resume">Resume</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </nav>
-        </div>
-        <div class="menu__wrapper col-md-12 d-lg-none">
-          <button type="button" class="menu__mobile-button">
-            <span><i class="fas fa-bars" aria-hidden="true"></i></span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!--Main menu-->
-
-  <!-- Mobile menu -->
-  <div class="mobile-menu d-lg-none">
-    <div class="container">
-      <div class="mobile-menu__close">
-        <span><i class="mdi mdi-close" aria-hidden="true"></i></span>
-      </div>
-      <nav class="mobile-menu__wrapper">
-        <ul>
-          <li><a href="#hello">Hello</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="#top">Kishan Patel</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </div>
-  </div>
-  <!-- Mobile menu -->
-
-  <!--Header-->
-  <header class="main-header" style="background-image: url(assets/img/profile_photo.jpg); object-fit: cover;">
-    <div class="container">
-      <div class="row personal-profile">
-        <div class="col-md-7">
-          <p class="personal-profile__name">Kishan Patel_</p>
-          <p class="personal-profile__work">Full-Stack Senior Software Engineer — Micro Frontend Platforms &amp; AI-Augmented Engineering</p>
-          <div class="personal-profile__contacts">
-            <dl class="contact-list contact-list__opacity-titles">
-              <dt>Age:</dt>
-              <dd id="date">getAge()</dd>
-              <dt>Phone:</dt>
-              <dd><a href="tel:+1(647)613-7564">+1(647)613-7564</a></dd>
-              <dt>Email:</dt>
-              <dd><a href="mailto:kaumik1219@gmail.com">kaumik1219@gmail.com</a></dd>
-              <dt>Address:</dt>
-              <dd>Toronto, ON</dd>
-            </dl>
-          </div>
-          <p class="personal-profile__social">
-            <a href="https://github.com/patelsaheb1219" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/patelsaheb1219" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/patelsaheb1219/" target="_blank"><i class="fab fa-instagram"></i></a>
-          </p>
-        </div>
-        <div class="col-md-4 personal-profile__avatar">
-          <img class="" src="assets/img/profile_photo.jpg" alt="avatar">
-        </div>
-      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch theme" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
     </div>
   </header>
-  <!--Header-->
 
-  <!--Hello-->
-  <section id="hello" class="container section">
-    <div class="row">
-      <div class="col-md-10">
-        <h2 id="hello_header" class="section__title">Hi_</h2>
-        <p class="section__description">
-          👋 Hi, I’m Kishan. I build the systems that let engineering teams move faster — not just the features inside them.<br><br>
-          Over the past 6+ years I’ve grown from a full-stack developer shipping React and Java Spring Boot applications into a Senior Software Engineer leading platform-level work at LexisNexis: a shared component library used by 10 teams, which cut 20,000+ lines of duplicate UI code, and an internal initiative that embeds AI agents directly into our delivery pipeline.<br><br>
-          I built an MCP server that brings our component library into Claude, Codex, and GitHub Copilot, designed agent orchestration that turns user stories that used to take days into work that finishes in minutes, and cut our AI tooling costs by 40%.<br><br>
-          Open to Senior, Staff, and Principal Engineer roles.
-        </p>
-        <a href="./assets/kishanpatel.pdf" target="_blank" class="section_btn site-btn"><img
-            src="assets/img/img_btn_icon.html" alt="">Download CV</a>
-      </div>
-    </div>
-  </section>
-  <!--Hello-->
-
-  <hr>
-
-  <!--Resume-->
-  <section id="resume" class="container section">
-    <div class="row">
-      <div class="col-md-10">
-        <h2 id="resume_header" class="section__title">Resume_</h2>
-        <p class="section__description">
-          I care about the same thing at every level: engineering that compounds — code, tools, and workflows that make
-          the next feature faster to build, not just this one.
-        </p>
-      </div>
-    </div>
-    <!-- <div class="row section__resume progress-list js-progress-list">
-      <div class="col-md-12">
-        <h3 class="progress-list__title">Github Contributions</h3>
-      </div>
-      <img src="https://ghchart.rshah.org/6d56c1/patelsaheb1219" alt="Kishan's Github chart"
-        style="width: 100%; height: auto;" />
-    </div> -->
-    <div class="row mt-4">
-      <div class="col-md-8 section__resume resume-list">
-        <h3 class="resume-list_title">employment</h3>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">LexisNexis Canada</p>
-          <p class="resume-list__block-date">September 2026 – Present &middot; North York, ON</p>
-          <p>Senior Software Engineer I</p>
-          <ul>
-            <li>Leading an internal AI Innovation initiative, scaling practices like spec-driven development and agent orchestration across multiple product teams.</li>
-            <li>Built an MCP server that brings our component library into AI coding tools (Claude, Codex, GitHub Copilot), plus a screenshot/Figma-to-UI feature that generates working interfaces from design.</li>
-            <li>Reduced AI tooling costs by 40% through custom skills, commands, and smarter model selection.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">LexisNexis Canada</p>
-          <p class="resume-list__block-date">March 2025 – September 2026 &middot; North York, ON</p>
-          <p>Software Engineer III</p>
-          <ul>
-            <li>Developed a custom Agent Skill that automates legacy-to-modern architecture migration, cutting effort from 24–40 hours to under 10 minutes.</li>
-            <li>Built and deployed a custom MCP server for frontend component development, saving an estimated 2–4 hours of boilerplate setup per component.</li>
-            <li>Integrated AI custom instructions and agent skills into the component library so agents generate standards-compliant components, reducing code review cycles by an estimated 40–50%.</li>
-            <li>Architected an enterprise UI component library to improve consistency and reuse across product lines.</li>
-            <li>Built Microsoft Word add-ins using React.js and OfficeJS.</li>
-            <li>Led a team of 4 engineers — conducting design reviews, mentoring on architecture decisions, and enforcing testing and accessibility standards.</li>
-            <li>Drove a 20% system performance improvement through systematic code refactoring and modular design patterns.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">LexisNexis Canada</p>
-          <p class="resume-list__block-date">May 2023 – February 2025 &middot; North York, ON</p>
-          <p>Software Engineer II</p>
-          <ul>
-            <li>Mentored junior engineers, resulting in a 15% lift in overall team productivity.</li>
-            <li>Identified and resolved critical technical debt across legacy frontend systems, contributing to a 20% improvement in system performance.</li>
-            <li>Established code review processes and engineering standards that improved delivery quality and reduced post-release defects.</li>
-            <li>Built Microsoft Word add-ins using React.js and Micro Frontend Architecture.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">LexisNexis Canada (AppFabs Inc.)</p>
-          <p class="resume-list__block-date">September 2022 – April 2023 &middot; Toronto, ON</p>
-          <p>Software Engineer I</p>
-          <ul>
-            <li>Developed a Microsoft Word add-in using React, OfficeJS, and Fluent UI with full accessibility compliance.</li>
-            <li>Built an Admin Centre with Angular 15 and Angular Material, improving admin workflow efficiency by 25%.</li>
-            <li>Reduced frontend bug count by 30% by implementing comprehensive unit and integration tests with React Testing Library and Jest.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Sisnarine Technologies Inc.</p>
-          <p class="resume-list__block-date">May 2022 – September 2022 &middot; Mississauga, ON</p>
-          <p>Full-Stack Developer (Co-op)</p>
-          <ul>
-            <li>Structured a Node.js codebase to industry and company standards.</li>
-            <li>Integrated 3 APIs: Bambora payments, Microsoft Graph for email, and EasyPost for shipping and tracking.</li>
-            <li>Deployed the application to Microsoft Azure using GitHub Actions.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Code Symphony LLP</p>
-          <p class="resume-list__block-date">September 2019 – March 2021 &middot; Jamnagar, India</p>
-          <p>Full-Stack Developer</p>
-          <ul>
-            <li>Developed 5+ web applications using React, JavaScript, HTML5, and CSS3.</li>
-            <li>Implemented Redux state management that improved performance by 25%.</li>
-            <li>Mentored 5 interns through code reviews and pair programming, and improved product efficiency by 30%.</li>
-          </ul>
-          <a href="./assets/lor_code_symphony.pdf" target="_blank" class="resume-list__block-date"
-            style="color: #6D56C1; font-size: 18px;">Letter Of Recommendation</a>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Freelance</p>
-          <p class="resume-list__block-date">January 2019 – August 2019</p>
-          <p>Freelance Developer</p>
-          <ul>
-            <li>Published 15+ mobile applications to the Play Store and App Store with an agile team of 6–7 developers.</li>
-            <li>Converted 20+ wireframes into web pages using React and Material UI.</li>
-            <li>Customized the UI of a cross-platform mobile app with React Native Elements and React Native Paper.</li>
-          </ul>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">ITLION Pvt. Ltd.</p>
-          <p class="resume-list__block-date">April 2018 – December 2018</p>
-          <p>Web Developer (Intern)</p>
-          <ul>
-            <li>Developed and tested client web applications using PHP and Bootstrap.</li>
-            <li>Worked on SOLAR, an ERP-based project.</li>
-          </ul>
-          <a href="./assets/lor_itlion.pdf" target="_blank" class="resume-list__block-date"
-            style="color: #6D56C1; font-size: 18px;">Letter Of Recommendation</a>
+  <main id="main">
+    <div class="wrap hero" id="top">
+      <div>
+        <h1>I build the systems that let engineering teams move faster.</h1>
+        <p>I’m a full-stack Senior Software Engineer at LexisNexis in Toronto. I lead work on our micro frontend platform and on putting AI agents into how we ship.</p>
+        <div class="actions">
+          <a class="button" href="mailto:kaumik1219@gmail.com">Email me</a>
+          <a href="assets/kishanpatel.pdf">Download CV</a>
+          <a href="https://www.linkedin.com/in/patelsaheb1219">LinkedIn</a>
+          <a href="https://github.com/patelsaheb1219">GitHub</a>
         </div>
       </div>
-    </div>
-    <div class="row">
-      <div class="col-md-8 section__resume resume-list">
-        <h3 class="resume-list_title">education</h3>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Lambton College, Mississauga</p>
-          <p class="resume-list__block-date">January 2021 – September 2022</p>
-          <p>Post Graduate Certificate — Computer Software &amp; Database Development</p>
-          <p class="resume-list__block-date">GPA: 3.71 / 4.0</p>
-        </div>
-        <div class="resume-list__block">
-          <p class="resume-list__block-title">Government Engineering College, Modasa (Gujarat Technical University)</p>
-          <p class="resume-list__block-date">2015 – 2019</p>
-          <p>Bachelor of Engineering — Information Technology</p>
-          <p class="resume-list__block-date">CGPA: 7.65</p>
-        </div>
-      </div>
-    </div>
-    <div class="row section__resume">
-      <div class="col-md-10">
-        <h3 class="resume-list_title">skills</h3>
-        <div class="mt-3">
-          <div class="skill-category">
-            <p class="skill-category__title">Languages</p>
-            <div class="skill-chips">
-              <span class="skill-chip">TypeScript</span>
-              <span class="skill-chip">JavaScript (ES2022+)</span>
-              <span class="skill-chip">HTML5</span>
-              <span class="skill-chip">CSS3</span>
-              <span class="skill-chip">Python</span>
-              <span class="skill-chip">Java</span>
-              <span class="skill-chip">C#.NET</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">Frontend</p>
-            <div class="skill-chips">
-              <span class="skill-chip">React.js</span>
-              <span class="skill-chip">React Native</span>
-              <span class="skill-chip">Angular</span>
-              <span class="skill-chip">Angular Material</span>
-              <span class="skill-chip">Redux</span>
-              <span class="skill-chip">Redux Toolkit</span>
-              <span class="skill-chip">Redux-Saga</span>
-              <span class="skill-chip">Micro Frontend Architecture</span>
-              <span class="skill-chip">Fluent UI</span>
-              <span class="skill-chip">Chakra UI</span>
-              <span class="skill-chip">React Hook Form</span>
-              <span class="skill-chip">Zod</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">AI &amp; Developer Tooling</p>
-            <div class="skill-chips">
-              <span class="skill-chip">MCP Servers (Node.js)</span>
-              <span class="skill-chip">GitHub Copilot</span>
-              <span class="skill-chip">Agentic Workflows</span>
-              <span class="skill-chip">Custom AI Agents</span>
-              <span class="skill-chip">Cursor</span>
-              <span class="skill-chip">Claude Code</span>
-              <span class="skill-chip">Codex</span>
-              <span class="skill-chip">Agent Skills</span>
-              <span class="skill-chip">Spec-Driven Development</span>
-              <span class="skill-chip">OfficeJS Add-ins</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">Backend &amp; API</p>
-            <div class="skill-chips">
-              <span class="skill-chip">Node.js</span>
-              <span class="skill-chip">Java Spring Boot</span>
-              <span class="skill-chip">GraphQL</span>
-              <span class="skill-chip">REST APIs</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">Databases</p>
-            <div class="skill-chips">
-              <span class="skill-chip">MongoDB</span>
-              <span class="skill-chip">PostgreSQL</span>
-              <span class="skill-chip">MySQL</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">Testing</p>
-            <div class="skill-chips">
-              <span class="skill-chip">Jest</span>
-              <span class="skill-chip">Cypress</span>
-              <span class="skill-chip">React Testing Library</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <p class="skill-category__title">Tooling &amp; CI/CD</p>
-            <div class="skill-chips">
-              <span class="skill-chip">Git</span>
-              <span class="skill-chip">GitHub</span>
-              <span class="skill-chip">BuildKite</span>
-              <span class="skill-chip">Webpack</span>
-              <span class="skill-chip">Vite</span>
-              <span class="skill-chip">AWS</span>
-              <span class="skill-chip">Azure</span>
-              <span class="skill-chip">GitHub Actions</span>
-              <span class="skill-chip">Kubernetes</span>
-              <span class="skill-chip">Heroku</span>
-              <span class="skill-chip">Jira</span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <img src="assets/img/profile_photo.jpg" width="498" height="550" alt="Kishan Patel">
     </div>
 
-    <div class="row section__resume resume-list">
-      <div class="col-md-12">
-        <h3 class="resume-list_title">Licenses & certifications</h3>
+    <section class="scale" aria-labelledby="scale-title">
+      <div class="wrap">
+        <h2 id="scale-title">Engineering effort, drawn to scale</h2>
+        <p class="scale-note">Two jobs my AI tooling took over at LexisNexis. Every bar uses the same scale, so the short ones really are that short.</p>
+        <div class="measure">
+          <h3>Migrating a legacy architecture</h3>
+          <div class="bar-row bar-full"><span class="bar bar-before bar-range" style="--minutes: 2400"></span><span class="bar-label">24 to 40 hours by hand</span></div>
+          <div class="bar-row"><span class="bar bar-after" style="--minutes: 10"></span><span class="bar-label">Under 10 minutes with an Agent Skill</span></div>
+        </div>
+        <div class="measure">
+          <h3>Turning a screenshot into a React component</h3>
+          <div class="bar-row"><span class="bar bar-before" style="--minutes: 240"></span><span class="bar-label">4 hours by hand</span></div>
+          <div class="bar-row"><span class="bar bar-after" style="--minutes: 5"></span><span class="bar-label">Under 5 minutes with the MCP server</span></div>
+        </div>
+        <dl class="results">
+          <div><dt>teams using the shared component library</dt><dd>10</dd></div>
+          <div><dt>lines of duplicate UI code removed</dt><dd>20,000+</dd></div>
+          <div><dt>cut from our AI tooling costs</dt><dd>40%</dd></div>
+        </dl>
       </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Introduction to Claude Cowork</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Anthropic
-          <br />
-          Issued Aug 2026
-          <br />
-          <span style="text-transform: none;">Credential ID j5j7hcguw6s8</span>
-        </p>
-        <a href="https://verify.skilljar.com/c/j5j7hcguw6s8" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Claude Code 101</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Anthropic
-          <br />
-          Issued Apr 2026
-          <br />
-          <span style="text-transform: none;">Credential ID 5gz3838da73e</span>
-        </p>
-        <a href="https://verify.skilljar.com/c/5gz3838da73e" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Google Cloud Platform Fundamentals: Core Infrastructure</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Coursera
-          <br />
-          Issued Apr 2020 - No Expiration Date
-          <br />
-          Credential ID JRUH3ZZUWLLD
-        </p>
-        <a href="https://www.coursera.org/account/accomplishments/certificate/JRUH3ZZUWLLD" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Using Databases with Python</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Coursera
-          <br />
-          Issued Sept 2017 - No Expiration Date
-          <br />
-          Credential ID PT39P8FP4R83
-        </p>
-        <a href="https://www.coursera.org/account/accomplishments/certificate/PT39P8FP4R83" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Using Python to Access Web Data</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Coursera
-          <br />
-          Issued June 2017 - No Expiration Date
-          <br />
-          Credential ID 9HH98B6HHPMN
-        </p>
-        <a href="https://www.coursera.org/account/accomplishments/certificate/9HH98B6HHPMN" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Python Data Structures</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Coursera
-          <br />
-          Issued Apr 2017 - No Expiration Date
-          <br />
-          Credential ID AZ9ENA8HD65P
-        </p>
-        <a href="https://www.coursera.org/account/accomplishments/certificate/AZ9ENA8HD65P" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-      <div class="col-md-10 mr-auto project-card p-4">
-        <h4 class="project-card__title">Programming for Everybody (Getting Started with Python)</h4>
-        <p class="section__description"
-          style="text-transform: capitalize; font-weight: 100; font-size: 14px; margin-bottom: 10px;">
-          Coursera
-          <br />
-          Issued March 2017 - No Expiration Date
-          <br />
-          Credential ID G55PCL7YM3AA
-        </p>
-        <a href="https://www.coursera.org/account/accomplishments/certificate/G55PCL7YM3AA" target="_blank"
-          class="project-card__link" style="margin-top: 5px;">See credential</a>
-      </div>
-    </div>
-  </section>
-  <!--Resume-->
+    </section>
 
-  <hr>
-
-  <!--Projects-->
-  <section id="projects" class="container section">
-    <div class="row">
-      <div class="col-md-10">
-        <h2 id="portfolio_header" class="section__title">Projects_</h2>
-        <p class="section__description">
-          A selection of projects that demonstrate my expertise in AI-powered developer tooling, enterprise frontend systems, and full-stack development.
-        </p>
-      </div>
-    </div>
-    <div class="row mt-4">
-      <div class="col-md-10">
-        <div class="project-card">
-          <h4 class="project-card__title">Screenshot-to-UI MCP Server</h4>
-          <p class="project-card__context">LexisNexis</p>
-          <p class="project-card__description">Built a custom MCP (Model Context Protocol) Server that accepts a UI screenshot and automatically generates production-ready React + TypeScript components — reducing development time from 4 hours to under 5 minutes (98% faster).</p>
-          <div class="project-card__tech">
-            <span>Node.js</span>
-            <span>React</span>
-            <span>TypeScript</span>
-            <span>Model Context Protocol</span>
-          </div>
-        </div>
-        <div class="project-card">
-          <h4 class="project-card__title">Enterprise Component Library</h4>
-          <p class="project-card__context">LexisNexis</p>
-          <p class="project-card__description">A shared UI component library now used by 10 teams, cutting 20,000+ lines of duplicate UI code. Agent skills and custom instructions built into the library let AI agents generate standards-compliant components.</p>
-          <div class="project-card__tech">
-            <span>React</span>
-            <span>Fluent UI</span>
-            <span>Micro Frontend Architecture</span>
-            <span>Agent Skills</span>
-          </div>
-        </div>
-        <div class="project-card">
-          <h4 class="project-card__title">Architecture Migration Agent Skill</h4>
-          <p class="project-card__context">LexisNexis</p>
-          <p class="project-card__description">A custom Agent Skill that automates legacy-to-modern architecture migration, reducing manual effort from 24–40 hours to under 10 minutes.</p>
-          <div class="project-card__tech">
-            <span>Agent Skills</span>
-            <span>Agentic Workflows</span>
-          </div>
-        </div>
-        <div class="project-card">
-          <h4 class="project-card__title">Microsoft Word Add-in</h4>
-          <p class="project-card__context">LexisNexis</p>
-          <p class="project-card__description">Built an enterprise Word add-in integrating legal research tools directly into the document editor with Office-native styling and full accessibility compliance.</p>
-          <div class="project-card__tech">
-            <span>React.js</span>
-            <span>OfficeJS</span>
-            <span>Fluent UI</span>
-            <span>Micro Frontend Architecture</span>
-          </div>
-        </div>
-        <div class="project-card">
-          <h4 class="project-card__title">DevCamper REST API</h4>
-          <p class="project-card__context">Personal Project</p>
-          <p class="project-card__description">Built a full REST API with authentication, authorization, and security hardening using express-mongo-sanitize and helmet.</p>
-          <div class="project-card__tech">
-            <span>Node.js</span>
-            <span>Express</span>
-            <span>MongoDB</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!--Projects-->
-
-  <!--Contact-->
-  <div class="background">
-    <div id="contact" class="container section">
+    <section class="wrap section" id="work">
+      <h2>Selected work</h2>
       <div class="row">
-        <div class="col-md-12">
-          <p id="contacts_header" class="section__title">Get in touch_</p>
+        <div>
+          <h3>Screenshot-to-UI MCP server</h3>
+          <p class="meta">LexisNexis</p>
+        </div>
+        <div>
+          <p>Takes a UI screenshot and generates production-ready React and TypeScript components. It also brings our component library into Claude, Codex, and GitHub Copilot, so engineers pull components straight into their IDE instead of digging through Storybook.</p>
+          <p class="meta">Node.js, React, TypeScript, Model Context Protocol</p>
         </div>
       </div>
-      <div class="row contacts">
-        <div class="col-md-12 col-lg-12">
-          <div class="contacts__social">
-            <div class="contact-cards">
-              <a href="tel:+16476137564" class="contact-card" target="_blank">
-                <i class="fas fa-phone-alt"></i>
-                <span class="contact-card__label">Phone</span>
-                <span class="contact-card__value">+1 (647) 613-7564</span>
-              </a>
-              <a href="mailto:kaumik1219@gmail.com" class="contact-card" target="_blank">
-                <i class="fas fa-envelope"></i>
-                <span class="contact-card__label">Email</span>
-                <span class="contact-card__value">kaumik1219@gmail.com</span>
-              </a>
-              <a href="https://www.linkedin.com/in/patelsaheb1219" class="contact-card" target="_blank">
-                <i class="fab fa-linkedin"></i>
-                <span class="contact-card__label">LinkedIn</span>
-                <span class="contact-card__value">patelsaheb1219</span>
-              </a>
-              <a href="https://github.com/patelsaheb1219" class="contact-card" target="_blank">
-                <i class="fab fa-github"></i>
-                <span class="contact-card__label">GitHub</span>
-                <span class="contact-card__value">patelsaheb1219</span>
-              </a>
-            </div>
-          </div>
-          <div class="footer">
-            <p>© 2026 Kishan Patel. All Rights Reserved</p>
-          </div>
+      <div class="row">
+        <div>
+          <h3>Enterprise component library</h3>
+          <p class="meta">LexisNexis</p>
+        </div>
+        <div>
+          <p>A shared UI library used by 10 teams. Agent skills and custom instructions built into it let AI agents generate components that already meet our standards.</p>
+          <p class="meta">React, Fluent UI, micro frontends, Agent Skills</p>
         </div>
       </div>
+      <div class="row">
+        <div>
+          <h3>Architecture migration skill</h3>
+          <p class="meta">LexisNexis</p>
+        </div>
+        <div>
+          <p>A custom Agent Skill that automates moving legacy code to our modern architecture, work that used to take an engineer most of a week.</p>
+          <p class="meta">Agent Skills, agentic workflows</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Microsoft Word add-in</h3>
+          <p class="meta">LexisNexis</p>
+        </div>
+        <div>
+          <p>Puts legal research tools directly in the document editor, with Office-native styling and full accessibility compliance.</p>
+          <p class="meta">React, OfficeJS, Fluent UI, micro frontends</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>DevCamper API</h3>
+          <p class="meta">Personal project</p>
+        </div>
+        <div>
+          <p>A REST API with authentication, authorization, and security hardening.</p>
+          <p class="meta">Node.js, Express, MongoDB</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="experience">
+      <h2>Experience</h2>
+      <div class="row">
+        <div>
+          <h3>LexisNexis Canada</h3>
+          <p class="meta">North York, Ontario</p>
+        </div>
+        <div>
+          <details class="role" open>
+            <summary><span class="role-title">Senior Software Engineer I</span> <span class="meta">Sep 2026 – Present</span></summary>
+            <ul>
+              <li>Leading an internal AI Innovation initiative, scaling practices like spec-driven development and agent orchestration across multiple product teams.</li>
+              <li>Built an MCP server that brings our component library into AI coding tools (Claude, Codex, GitHub Copilot), plus a screenshot/Figma-to-UI feature that generates working interfaces from design.</li>
+              <li>Reduced AI tooling costs by 40% through custom skills, commands, and smarter model selection.</li>
+            </ul>
+          </details>
+          <details class="role" open>
+            <summary><span class="role-title">Software Engineer III</span> <span class="meta">Mar 2025 – Sep 2026</span></summary>
+            <ul>
+              <li>Developed a custom Agent Skill that automates legacy-to-modern architecture migration, cutting effort from 24–40 hours to under 10 minutes.</li>
+              <li>Built and deployed a custom MCP server for frontend component development, saving an estimated 2–4 hours of boilerplate setup per component.</li>
+              <li>Integrated AI custom instructions and agent skills into the component library so agents generate standards-compliant components, reducing code review cycles by an estimated 40–50%.</li>
+              <li>Architected an enterprise UI component library to improve consistency and reuse across product lines.</li>
+              <li>Built Microsoft Word add-ins using React.js and OfficeJS.</li>
+              <li>Led a team of 4 engineers — conducting design reviews, mentoring on architecture decisions, and enforcing testing and accessibility standards.</li>
+              <li>Drove a 20% system performance improvement through systematic code refactoring and modular design patterns.</li>
+            </ul>
+          </details>
+          <details class="role">
+            <summary><span class="role-title">Software Engineer II</span> <span class="meta">May 2023 – Feb 2025</span></summary>
+            <ul>
+              <li>Mentored junior engineers, resulting in a 15% lift in overall team productivity.</li>
+              <li>Identified and resolved critical technical debt across legacy frontend systems, contributing to a 20% improvement in system performance.</li>
+              <li>Established code review processes and engineering standards that improved delivery quality and reduced post-release defects.</li>
+              <li>Built Microsoft Word add-ins using React.js and Micro Frontend Architecture.</li>
+            </ul>
+          </details>
+          <details class="role">
+            <summary><span class="role-title">Software Engineer I, via AppFabs Inc.</span> <span class="meta">Sep 2022 – Apr 2023</span></summary>
+            <ul>
+              <li>Developed a Microsoft Word add-in using React, OfficeJS, and Fluent UI with full accessibility compliance.</li>
+              <li>Built an Admin Centre with Angular 15 and Angular Material, improving admin workflow efficiency by 25%.</li>
+              <li>Reduced frontend bug count by 30% by implementing comprehensive unit and integration tests with React Testing Library and Jest.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Sisnarine Technologies</h3>
+          <p class="meta">Mississauga, Ontario</p>
+        </div>
+        <div>
+          <details class="role">
+            <summary><span class="role-title">Full-Stack Developer, Co-op</span> <span class="meta">May 2022 – Sep 2022</span></summary>
+            <ul>
+              <li>Structured a Node.js codebase to industry and company standards.</li>
+              <li>Integrated 3 APIs: Bambora payments, Microsoft Graph for email, and EasyPost for shipping and tracking.</li>
+              <li>Deployed the application to Microsoft Azure using GitHub Actions.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Code Symphony</h3>
+          <p class="meta">Jamnagar, India</p>
+        </div>
+        <div>
+          <details class="role">
+            <summary><span class="role-title">Full-Stack Developer</span> <span class="meta">Sep 2019 – Mar 2021</span></summary>
+            <ul>
+              <li>Developed 5+ web applications using React, JavaScript, HTML5, and CSS3.</li>
+              <li>Implemented Redux state management that improved performance by 25%.</li>
+              <li>Mentored 5 interns through code reviews and pair programming, and improved product efficiency by 30%.</li>
+            </ul>
+            <p><a href="assets/lor_code_symphony.pdf">Letter of recommendation from Code Symphony (PDF)</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Freelance</h3>
+          <p class="meta">Web and mobile</p>
+        </div>
+        <div>
+          <details class="role">
+            <summary><span class="role-title">Freelance Developer</span> <span class="meta">Jan 2019 – Aug 2019</span></summary>
+            <ul>
+              <li>Published 15+ mobile applications to the Play Store and App Store with an agile team of 6–7 developers.</li>
+              <li>Converted 20+ wireframes into web pages using React and Material UI.</li>
+              <li>Customized the UI of a cross-platform mobile app with React Native Elements and React Native Paper.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>ITLION</h3>
+          <p class="meta">Software and web services</p>
+        </div>
+        <div>
+          <details class="role">
+            <summary><span class="role-title">Web Developer, Intern</span> <span class="meta">Apr 2018 – Dec 2018</span></summary>
+            <ul>
+              <li>Developed and tested client web applications using PHP and Bootstrap.</li>
+              <li>Worked on SOLAR, an ERP-based project.</li>
+            </ul>
+            <p><a href="assets/lor_itlion.pdf">Letter of recommendation from ITLION (PDF)</a></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="skills">
+      <h2>Skills</h2>
+      <div class="row">
+        <div>
+          <h3>AI and developer tooling</h3>
+        </div>
+        <div>
+          <p>MCP servers, Agent Skills, custom AI agents, agentic workflows, spec-driven development, Claude Code, Codex, GitHub Copilot, Cursor, OfficeJS add-ins</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Frontend</h3>
+        </div>
+        <div>
+          <p>React, React Native, Angular, Angular Material, Redux, Redux Toolkit, Redux-Saga, micro frontends, Fluent UI, Chakra UI, React Hook Form, Zod</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Languages</h3>
+        </div>
+        <div>
+          <p>TypeScript, JavaScript, HTML, CSS, Python, Java, C#</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Backend and data</h3>
+        </div>
+        <div>
+          <p>Node.js, Java Spring Boot, GraphQL, REST APIs, MongoDB, PostgreSQL, MySQL</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Testing</h3>
+        </div>
+        <div>
+          <p>Jest, Cypress, React Testing Library</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Delivery</h3>
+        </div>
+        <div>
+          <p>Git, GitHub Actions, Buildkite, Webpack, Vite, AWS, Azure, Kubernetes, Heroku, Jira</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="education">
+      <h2>Education and certificates</h2>
+      <div class="row">
+        <div>
+          <h3>Lambton College</h3>
+          <p class="meta">2021 – 2022</p>
+        </div>
+        <div>
+          <p>Postgraduate certificate in Computer Software and Database Development</p>
+          <p class="meta">GPA 3.71 / 4.0</p>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Government Engineering College, Modasa</h3>
+          <p class="meta">2015 – 2019</p>
+        </div>
+        <div>
+          <p>Bachelor of Engineering in Information Technology, Gujarat Technical University</p>
+          <p class="meta">CGPA 7.65</p>
+        </div>
+      </div>
+      <div class="row">
+        <h3>Certificates</h3>
+        <ul class="plain-list">
+            <li><a href="https://verify.skilljar.com/c/j5j7hcguw6s8">Introduction to Claude Cowork</a> <span class="meta">Anthropic, 2026</span></li>
+            <li><a href="https://verify.skilljar.com/c/5gz3838da73e">Claude Code 101</a> <span class="meta">Anthropic, 2026</span></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/certificate/JRUH3ZZUWLLD">Google Cloud Platform Fundamentals: Core Infrastructure</a> <span class="meta">Coursera, 2020</span></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/certificate/PT39P8FP4R83">Using Databases with Python</a> <span class="meta">Coursera, 2017</span></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/certificate/9HH98B6HHPMN">Using Python to Access Web Data</a> <span class="meta">Coursera, 2017</span></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/certificate/AZ9ENA8HD65P">Python Data Structures</a> <span class="meta">Coursera, 2017</span></li>
+            <li><a href="https://www.coursera.org/account/accomplishments/certificate/G55PCL7YM3AA">Programming for Everybody (Getting Started with Python)</a> <span class="meta">Coursera, 2017</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>I’m always happy to talk with people working on platforms, component systems, or AI-assisted engineering.</p>
+      <a class="email" href="mailto:kaumik1219@gmail.com">kaumik1219@gmail.com</a>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/patelsaheb1219">LinkedIn</a></li>
+        <li><a href="https://github.com/patelsaheb1219">GitHub</a></li>
+        <li><a href="https://www.instagram.com/patelsaheb1219/">Instagram</a></li>
+        <li><a href="assets/kishanpatel.pdf">Download CV</a></li>
+      </ul>
+      <small>© 2026 Kishan Patel</small>
     </div>
-  </div>
-  <!--Contact-->
+  </footer>
 
-  <script src="assets/js/jquery-2.2.4.min.js"></script>
-  <script src="assets/js/popper.min.js"></script>
-  <script src="assets/js/bootstrap.min.js"></script>
-  <script src="assets/js/menu.js"></script>
-  <script src="assets/js/jquery.waypoints.js"></script>
-  <script src="assets/js/progress-list.js"></script>
-  <script src="assets/js/section.js"></script>
-  <script src="assets/js/portfolio-filter.js"></script>
-  <script src="assets/js/slider-carousel.js"></script>
-  <script src="assets/js/mobile-menu.js"></script>
-  <script src="assets/js/mbclicker.min.js"></script>
-  <script src="assets/js/site-btn.js"></script>
-  <script src="assets/js/style-switcher.js"></script>
-  <script>
-    function getAge() {
-      var today = new Date();
-      var birthDate = new Date('10/21/1997');
-      var age = today.getFullYear() - birthDate.getFullYear();
-      var m = today.getMonth() - birthDate.getMonth();
-      if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
-        age = age - 1;
-      }
-
-      return age;
-    }
-    document.getElementById("date").innerHTML = getAge();
-  </script>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-139591409-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-  </script>
+  <script src="assets/js/site.js"></script>
 </body>
 
 </html>

@@ -1,29 +1,26 @@
-# Kishan Patel — Portfolio
+# Kishan Patel: Portfolio
 
-Personal portfolio website for **Kishan Patel**, Senior Software Engineer based in Toronto, ON.
+Personal portfolio of Kishan Patel, Senior Software Engineer in Toronto.
 
-## Live Site
+Live site: [patelsaheb.com](https://patelsaheb.com)
 
-[kishanpatel.dev](https://kishanpatel.dev)
+## Structure
 
-## About
+- `index.html`: all page content
+- `assets/css/site.css`: styles, with light and dark themes set by CSS variables
+- `assets/js/site.js`: theme toggle
+- `assets/kishanpatel.pdf`: CV behind the download links
 
-Single-page portfolio built with Bootstrap 4, jQuery, and Font Awesome 6. Highlights include:
+Plain HTML, CSS, and JavaScript, with no build step or dependencies. Fonts load from Google Fonts.
 
-- **Bio** — Senior Software Engineer with 6+ years of experience in React.js, TypeScript, and Micro Frontend Architecture
-- **Skills** — Tag/pill-style skill chips across 7 categories (Frontend, Backend, Cloud, etc.)
-- **Experience** — 4 roles with detailed bullet points (LexisNexis, Zynga, S&P Global, Code Symphony)
-- **Projects** — MCP Server UI Generator, Micro Frontend Platform, Real-Time Analytics Dashboard
-- **Education** — Lambton College (PG Certificate) & Gujarat Technical University (B.Tech IT)
-- **Contact** — Phone, Email, LinkedIn, GitHub
+## Local development
 
-## Tech Stack
+```bash
+python3 -m http.server 8000
+```
 
-- HTML5 / CSS3 / Bootstrap 4
-- Font Awesome 6.4.0 (CDN)
-- jQuery 2.2.4
-- Vanilla JS
+Then open http://localhost:8000.
 
-## Local Development
+## Deployment
 
-Open `index.html` directly in a browser — no build step required.
+Pushing to `main` deploys to GitHub Pages.
